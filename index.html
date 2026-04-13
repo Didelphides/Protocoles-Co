@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Protocoles & Co</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+        header {
+            background-color: #333;
+            color: white;
+            padding: 10px;
+        }
+        .touches-container {
+            display: none;
+            margin-top: 20px;
+        }
+        .touche {
+            display: block;
+            margin: 10px 0;
+            padding: 10px;
+            background-color: #f0f0f0;
+            border: 1px solid #ccc;
+            text-decoration: none;
+            color: #333;
+        }
+        .touche:hover {
+            background-color: #e0e0e0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Bienvenue sur Protocoles & Co</h1>
+        <p>Site de protocoles et prise en charge d'anesthésie réanimation</p>
+    </header>
+    <main>
+        <button id="show-touches">Protocoles d'antibioprophylaxie</button>
+        <div id="touches-container" class="touches-container">
+            <h2>Autres touches :</h2>
+            <a href="urologie.html" class="touche">Urologie</a>
+            <a href="#" class="touche">Touche 2</a>
+            <a href="#" class="touche">Touche 3</a>
+            <!-- Ajoutez d'autres liens ici -->
+        </div>
+    </main>
+    <script>
+        document.getElementById('show-touches').addEventListener('click', function() {
+            var container = document.getElementById('touches-container');
+            if (container.style.display === 'none' || container.style.display === '') {
+                container.style.display = 'block';
+            } else {
+                container.style.display = 'none';
+            }
+        });
+    </script>
+</body>
+</html>
+git add index.html urologie.html
+git commit -m "Ajouter menus déroulants et page urologie"
+git push origin main
