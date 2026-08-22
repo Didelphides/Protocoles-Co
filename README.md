@@ -1,11 +1,11 @@
-# Protocoles-Co
+# HospitAID
 Site de protocoles et prise en charge d'anesthésie réanimation
 <!DOCTYPE html>
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Protocoles & Co</title>
+    <title>HospitAID</title>
     <style>
         body {
             font-family: Arial, sans-serif;
